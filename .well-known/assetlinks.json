@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.pahanmy.twa",
-        "sha256_cert_fingerprints": ["DF:51:FC:BB:58:AC:B4:57:08:28:84:34:BD:59:59:62:D3:EF:F7:94:95:A2:C3:A7:D7:9C:4B:C3:31:3E:18:81"]
-      }
-    }]
