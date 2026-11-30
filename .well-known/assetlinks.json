@@ -1,8 +1,22 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.pahanmy.twa",
-        "sha256_cert_fingerprints": ["3E:70:2E:2D:83:7F:3C:EB:5F:ED:51:F7:50:0F:71:24:00:44:F8:B8:9C:67:0F:42:80:C9:3E:B5:8A:D7:A8:49"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.pahanmy.twa",
+      "sha256_cert_fingerprints": [
+        "3E:70:2E:2D:83:7F:3C:EB:5F:ED:51:F7:50:0F:71:24:00:44:F8:B8:9C:67:0F:42:80:C9:3E:B5:8A:D7:A8:49"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.pahanmy.sparkadmin",
+      "sha256_cert_fingerprints": [
+        "AC:40:4D:15:56:76:CD:A9:70:38:16:E1:0F:C6:A1:85:E1:7B:C7:95:C4:B5:C9:3D:29:C2:5F:61:D8:AD:84:48"
+      ]
+    }
+  }
+]
